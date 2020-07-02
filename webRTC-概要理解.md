@@ -105,4 +105,4 @@ ICEの候補(以下ICECanditate)は、SDPの交換が終わったらひたすら
 
 また、ここまでの流れを書いたサンプルコードがあるので参考にしてほしい。(流れを追って解読するのは少し時間がかかるかもしれない)
 
-https://github.com/YokoyamaLab/Hayashida-kazuma/blob/master/webRTC_%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E9%96%93%E9%80%9A%E4%BF%A1%E3%81%8C%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%BE%E3%81%A7.html
+https://github.com/hysdkzm/research_hysdkzm/blob/master/webRTC_videochat_%E5%AE%8C%E6%88%90%E7%89%88.html
