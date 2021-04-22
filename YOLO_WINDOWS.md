@@ -1,8 +1,8 @@
-# PATH
-C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.3\bin
-C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.3\extras\CUPTI\lib64
-C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.3\include
-C:\Users\yokoy\cudnn-11.2-windows-x64-v8.1.1.33\cuda\bin
+## PATH
+C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.3\bin <br>
+C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.3\extras\CUPTI\lib64<br>
+C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.3\include<br>
+C:\Users\yokoy\cudnn-11.2-windows-x64-v8.1.1.33\cuda\bin<br>
 
 
 ### pthreadVC2.dllが見つからないため、コードの実行を続行できません
